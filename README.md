@@ -49,8 +49,8 @@ A full-stack reimbursement management system with multi-level approval workflows
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/princemalaviya153/reimbursement-management.git
-cd reimbursement-management
+git clone https://github.com/DakshSavani13/Reimbursement-Management.git
+cd Reimbursement-Management
 
 # Install backend
 cd server
