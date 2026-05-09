@@ -128,6 +128,5 @@ Open http://localhost:5173
 | GET | `/api/currency/countries` | Country list |
 | GET | `/api/currency/convert` | Currency conversion |
 
-## 👥 Team
 
-Built for hackathon virtual round.
+
